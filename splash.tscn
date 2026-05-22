@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://5vy6mj3rt3jx"]
+
+[ext_resource type="Script" uid="uid://qjnkh77dmykn" path="res://splash.gd" id="1_b04ml"]
+
+[node name="Splash" type="Control" unique_id=145778468]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_b04ml")
+
+[node name="Label" type="Label" parent="." unique_id=1617578923]
+layout_mode = 0
+offset_left = 95.0
+offset_top = 512.0
+offset_right = 146.0
+offset_bottom = 535.0
+text = "Splash"
+
+[node name="animator" type="AnimationPlayer" parent="." unique_id=1505865551]
